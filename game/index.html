@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDAL KART — ride the tide shortcut</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #06283d; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center;
+         font-family: Verdana, Geneva, sans-serif; color: #cfe8f2; }
+  h1 { font-size: 20px; letter-spacing: 4px; margin: 10px 0 4px; color: #ffd76a; }
+  p  { margin: 0 0 10px; font-size: 14px; color: #7fe3ff; letter-spacing: 1px; }
+  canvas { width: min(1280px, 98vw); aspect-ratio: 1280 / 800; display: block;
+           border: 3px solid #1d9fd1; border-radius: 10px; background: #0b5e7d;
+           box-shadow: 0 18px 60px rgba(0,0,0,0.65); cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>TIDAL KART</h1>
+<p>3 laps, 8 racers, one tide channel shortcut that flips every 13 seconds. WASD / arrows to drive, SPACE for items.</p>
+<canvas id="race" width="1280" height="800"></canvas>
+<script src="src/track-layout.js"></script>
+<script src="src/kart-physics.js"></script>
+<script src="src/kart-scene.js"></script>
+<script src="src/kart-audio.js"></script>
+<script src="src/kart-input.js"></script>
+</body>
+</html>
